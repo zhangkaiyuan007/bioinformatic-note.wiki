@@ -36,7 +36,7 @@ including ophthalmic images, videos, and electronic demographic medical records.
 - conducted research on the application of ML models for predicting DED in post-vitrectomy patients. They employed supervised ML models, namely Logistic Regression (LR) and Artificial Neural Network (ANN)
 ### FL and GNN (**Possible improvement**)
 - trust and understanding / application may better than ML
-- Lack of data
+- Lack of data(How to improve data quality)
 ### EAI
 XAI for improving databases quality
 ### Metaverse
@@ -65,9 +65,9 @@ XAI for improving databases quality
 ##### DED Detection Based on Tcm Methods
 > however, due to the different detection methods of dry eyes in hospitals of traditional chinese and western medicine, the detection standards, basis and schemes of traditional chinese and western medicine are even more different, such as the medication mode, type and dose of western medicine, the quantitative standard of syndrome of traditional Chinese medicine, the distribution and frequency of acupuncture points, etc., resulting in great differences in detection data.
 ##### DED Census Based on Demographic Factors
-# Discussion
+# Personal Thoughts
 - Improving the quality of databases is needed.
 - Trying other advanced AI based methods which have been used in other clinical area is necessary.
-- interpretability of ML/DL
+- interpretability of ML/DL (hard to develop)
 - Speeding convergence rate of NLP
 
