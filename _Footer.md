@@ -1,2 +1,1 @@
-<. .>
-  0
+Have a nice day!
